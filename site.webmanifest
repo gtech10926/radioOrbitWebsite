@@ -1,0 +1,36 @@
+{
+ "name": "Radio Orbit: FM Radio Online",
+ "short_name": "Radio Orbit",
+ "description": "Free live radio from 200+ countries.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0B0816",
+ "theme_color": "#0B0816",
+ "icons": [
+  {
+   "src": "assets/img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/img/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "related_applications": [
+  {
+   "platform": "play",
+   "url": "https://play.google.com/store/apps/details?id=com.radioorbit.app",
+   "id": "com.radioorbit.app"
+  }
+ ],
+ "prefer_related_applications": false
+}
